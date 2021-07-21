@@ -45,6 +45,13 @@ packages/tools-oss-cad-suite-linux_x86_64-0.0.3.tar.gz
 
 ## Release github Action
 
+* Go to the [Actions tab](https://github.com/FPGAwars/tools-oss-cad-suite/actions)
+* Select the **Release Worflow**
+* Click on **Run workflow**
+
+It will automatically create a new Release and upload the packages for all the platforms
+
+* **Edit the release** and **write the text** describing the changes
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
