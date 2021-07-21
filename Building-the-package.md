@@ -1,8 +1,25 @@
 [![](https://github.com/FPGAwars/tools-oss-cad-suite/raw/main/wiki/Logos/apio-tool-oss-cad-suite.svg)](https://github.com/FPGAwars/tools-oss-cad-suite/wiki)
 
-## Manual Building
+# Creating a new version of the package
 
-For building the packages ejecute the `build.sh` script passing the **target arquitecture** as a parameters
+* Edit the `VERSION` file and write the new version. Ex: `0.0.4`
+* Open the `build.sh` file and set the DATE of the source oss-cad-suite package to use. For example:
+```
+# -- DATE. It is used for getting the oss-cad-suite source package
+# -- If you want to genete an updated oss-cad-suite apio packages
+# -- set the new date
+YEAR=2021
+MONTH=06
+DAY=27
+```
+
+* Commit the changes
+
+The packages for the different architectures can be generated either locally (executing the build.sh script) or by launching manually the `Release` github action
+
+## Local Building
+
+For building the packages execute the `build.sh` script passing the **target arquitecture** as a parameters
 
 * **Target architectures**:
 
@@ -25,6 +42,9 @@ This is the generated package:
 ```
 packages/tools-oss-cad-suite-linux_x86_64-0.0.3.tar.gz
 ```
+
+## Release github Action
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
