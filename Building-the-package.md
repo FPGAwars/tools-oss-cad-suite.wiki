@@ -51,7 +51,7 @@ packages/tools-oss-cad-suite-linux_x86_64-0.0.3.tar.gz
 
 ![](https://github.com/FPGAwars/tools-oss-cad-suite/raw/main/wiki/Development/github-action-release.png)
 
-It will automatically create a new Release and upload the packages for all the platforms
+It will automatically **create a new Release** and **upload** the packages for all the platforms
 
 * **Edit the release** and **write the text** describing the changes
 
