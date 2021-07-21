@@ -7,3 +7,5 @@
 # TOOLs-oss-cad-suite
 
 ## Developers
+
+* [Building the package](https://github.com/FPGAwars/tools-oss-cad-suite/wiki/Building-the-package)  
