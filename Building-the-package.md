@@ -25,8 +25,9 @@ For building the packages execute the `build.sh` script passing the **target arq
 
 | Architecture  | Description |
 |-------------- |-------------|
-| linux_x86_64  | Linux 64 bits |
-| windows_amd64 | Windows 64 bits |
+| linux_x86_64  | Linux Intel 64 bits |
+| linux_aarch64 | Linux ARM 64-bits |
+| windows_amd64 | Windows 64 bits   |
 | darwin        | Mac 64 bits |
 
 Final packages will be deployed in the **\_packages** directory.
