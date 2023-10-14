@@ -1,9 +1,16 @@
 [![](https://github.com/FPGAwars/tools-oss-cad-suite/raw/main/wiki/Logos/apio-tool-oss-cad-suite.svg)](https://github.com/FPGAwars/tools-oss-cad-suite/wiki)
 
+# Releases and files
+
+* `VERSION`: It stores the stable version (The one downloaded by apio stable). DO NOT change this files unles you know exactly what you are doing. Usually it is changed to a new version after it has been tested during the development cycle
+* `VERSION_DEV`: It store the develop version (The one downloaded by apio development)
+
 # Creating a new version of the package
 
-* Edit the `VERSION` file and write the new version. Ex: `0.0.4`
-* Open the `build.sh` file and set the DATE of the source oss-cad-suite package to use. For example:
+A new prerelease will be created. It will not affet the current stable release or development release
+
+* Open the `build.sh` file
+* Set the DATE of the source oss-cad-suite package to use. For example:
 ```
 # -- DATE. It is used for getting the oss-cad-suite source package
 # -- If you want to genete an updated oss-cad-suite apio packages
@@ -11,6 +18,11 @@
 YEAR=2021
 MONTH=06
 DAY=27
+```
+* Set the version of the new release (Usually it is different from the stable and development versions
+```
+# -- Set the version for the new package
+VERSION=0.0.10
 ```
 
 * Commit the changes
@@ -41,7 +53,7 @@ Final packages will be deployed in the **\_packages** directory.
 This is the generated package:
 
 ```
-packages/tools-oss-cad-suite-linux_x86_64-0.0.3.tar.gz
+packages/tools-oss-cad-suite-linux_x86_64-0.0.10.tar.gz
 ```
 
 ## Release github Action
@@ -55,6 +67,18 @@ packages/tools-oss-cad-suite-linux_x86_64-0.0.3.tar.gz
 It will automatically **create a new Release** and **upload** the packages for all the platforms
 
 * **Edit the release** and **write the text** describing the changes
+
+## Testing the new release
+
+One the new pre-release is read, it can be installed in apio using this command:
+
+`apio install oss-cad-suite@version`
+
+Where `version` is the one used for generating the pre-release
+
+## Converting to stable or development version
+
+Just place the pre-release version in the files `VERSION` or `VERSION_DEV`. The effect is that the command `apio install oss-cad-suite` will install this version by default
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
