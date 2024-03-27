@@ -6,7 +6,7 @@ Apio package with selected binaries from the [YosysHQ/oss-cad-suite project](htt
 
 ## Install
 
-* Install [APIO](https://github.com/FPGAwars/apio)
+* Install [APIO](https://github.com/FPGAwars/apio/wiki/Quick-start)
 * Execute the following command:
 ```
 $ apio install oss-cad-suite
