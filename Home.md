@@ -11,6 +11,9 @@ Apio package with selected binaries from the [YosysHQ/oss-cad-suite project](htt
 ```
 apio install oss-cad-suite
 ```
+
+![](https://github.com/FPGAwars/Apio-wiki/blob/main/wiki/Apio-packages/apio-install-osscad-suite.png)  
+
 ## Usage
 
 The **oss-cad-suite** contains multiple toolchains and utilities, all in the **same package**
